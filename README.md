@@ -8,6 +8,16 @@ The analysis covers **4,654 trips** booked between **18 March 2019 and 28 August
 
 ## Dashboard overview
 
+### Page 1 – Financial Performance & Collections
+
+![Financial Performance and Collections](05_Screenshots/Collections.png)
+
+### Page 2 – Fleet Payables & Dispute Risk
+
+![Fleet Payables and Dispute Risk](05_Screenshots/Fleet%20Payables%20%26%20Disputes.png)
+
+### Key Performance Indicators
+
 | Collections | Result | Fleet Payables & Disputes | Result |
 |---|---:|---|---:|
 | Total trips | 4,654 | Outstanding payables | ₹18.56 lakh |
