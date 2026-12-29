@@ -1,0 +1,672 @@
+CaseID,TripID,Side,Reason,RaisedOn,DisputedAmount,ClosedOn,Outcome,ApprovedAdjustment
+D0001,T00006,AP,Missing or incorrect POD,30-08-2020,300,,Open,0
+D0002,T00014,AP,Advance discrepancy,27-08-2020,1200,,Open,0
+D0003,T00028,AP,Damage or shortage,29-08-2020,600,,Open,0
+D0004,T00029,AP,Damage or shortage,29-08-2020,1600,,Open,0
+D0005,T00037,AP,Damage or shortage,29-08-2020,200,,Open,0
+D0006,T00056,AP,Damage or shortage,28-08-2020,1900,,Open,0
+D0007,T00070,AP,Damage or shortage,28-08-2020,1900,,Open,0
+D0008,T00078,AP,Damage or shortage,28-08-2020,200,,Open,0
+D0009,T00079,AP,Damage or shortage,28-08-2020,600,,Open,0
+D0010,T00080,AP,Damage or shortage,28-08-2020,1500,,Open,0
+D0011,T00098,AP,Advance discrepancy,27-08-2020,2200,,Open,0
+D0012,T00110,AP,Damage or shortage,27-08-2020,500,,Open,0
+D0013,T00117,AP,Advance discrepancy,20-08-2020,300,,Open,0
+D0014,T00118,AP,Advance discrepancy,26-08-2020,200,,Open,0
+D0015,T00119,AP,Advance discrepancy,26-08-2020,500,31-08-2020,Closed without credit,0
+D0016,T00124,AP,Missing or incorrect POD,29-08-2020,2000,,Open,0
+D0017,T00133,AP,Advance discrepancy,21-08-2020,1300,,Open,0
+D0018,T00141,AP,Missing or incorrect POD,28-08-2020,2000,,Open,0
+D0019,T00143,AP,Advance discrepancy,26-08-2020,870,30-08-2020,Closed without credit,0
+D0020,T00148,AP,Missing or incorrect POD,28-08-2020,2100,,Open,0
+D0021,T00151,AP,Advance discrepancy,25-08-2020,1300,,Open,0
+D0022,T00169,AP,Advance discrepancy,20-08-2020,2200,,Open,0
+D0023,T00172,AP,Advance discrepancy,24-08-2020,900,,Open,0
+D0024,T00177,AR,Late delivery penalty,24-08-2020,1800,,Open,0
+D0025,T00190,AP,Damage or shortage,24-08-2020,1500,,Open,0
+D0026,T00192,AP,Advance discrepancy,24-08-2020,500,,Open,0
+D0027,T00209,AP,Missing or incorrect POD,26-08-2020,1300,,Open,0
+D0028,T00219,AR,Late delivery penalty,25-08-2020,1100,,Open,0
+D0029,T00222,AP,Advance discrepancy,18-08-2020,300,,Open,0
+D0030,T00226,AP,Advance discrepancy,20-08-2020,800,,Open,0
+D0031,T00244,AP,Missing or incorrect POD,24-08-2020,600,,Open,0
+D0032,T00248,AR,Short payment,31-08-2020,1700,,Open,0
+D0033,T00254,AP,Advance discrepancy,21-08-2020,600,,Open,0
+D0034,T00258,AP,Missing or incorrect POD,23-08-2020,1200,,Open,0
+D0035,T00260,AP,Advance discrepancy,18-08-2020,300,,Open,0
+D0036,T00261,AP,Damage or shortage,21-08-2020,1200,,Open,0
+D0037,T00266,AR,Short payment,31-08-2020,1000,,Open,0
+D0038,T00275,AP,Advance discrepancy,18-08-2020,1800,,Open,0
+D0039,T00279,AP,Damage or shortage,20-08-2020,900,,Open,0
+D0040,T00287,AP,Missing or incorrect POD,23-08-2020,700,,Open,0
+D0041,T00288,AR,Short payment,30-08-2020,1000,,Open,0
+D0042,T00312,AP,Damage or shortage,19-08-2020,600,25-08-2020,Closed without credit,0
+D0043,T00317,AP,Missing or incorrect POD,21-08-2020,1500,,Open,0
+D0044,T00324,AP,Advance discrepancy,18-08-2020,1700,26-08-2020,Closed without credit,0
+D0045,T00327,AP,Missing or incorrect POD,21-08-2020,1500,,Open,0
+D0046,T00332,AP,Missing or incorrect POD,21-08-2020,1500,,Open,0
+D0047,T00333,AP,Damage or shortage,19-08-2020,700,,Open,0
+D0048,T00336,AR,Late delivery penalty,19-08-2020,400,,Open,0
+D0049,T00354,AP,Damage or shortage,18-08-2020,1600,,Open,0
+D0050,T00357,AP,Damage or shortage,18-08-2020,1500,,Open,0
+D0051,T00358,AP,Missing or incorrect POD,20-08-2020,1600,,Open,0
+D0052,T00382,AR,Late delivery penalty,18-08-2020,600,31-08-2020,Closed without credit,0
+D0053,T00387,AP,Damage or shortage,17-08-2020,1800,,Open,0
+D0054,T00399,AR,Late delivery penalty,17-08-2020,900,,Open,0
+D0055,T00411,AP,Advance discrepancy,13-08-2020,1500,25-08-2020,Closed without credit,0
+D0056,T00421,AP,Advance discrepancy,11-08-2020,1500,,Open,0
+D0057,T00447,AP,Damage or shortage,14-08-2020,500,,Open,0
+D0058,T00454,AP,Missing or incorrect POD,16-08-2020,1300,31-08-2020,Closed without credit,0
+D0059,T00456,AP,Missing or incorrect POD,16-08-2020,900,29-08-2020,Closed without credit,0
+D0060,T00457,AP,Advance discrepancy,08-08-2020,200,12-08-2020,Closed without credit,0
+D0061,T00466,AP,Advance discrepancy,11-08-2020,1000,21-08-2020,Closed without credit,0
+D0062,T00475,AP,Missing or incorrect POD,17-08-2020,2000,,Open,0
+D0063,T00478,AP,Missing or incorrect POD,17-08-2020,1000,,Open,0
+D0064,T00488,AR,Late delivery penalty,14-08-2020,1500,,Open,0
+D0065,T00494,AP,Damage or shortage,15-08-2020,400,,Open,0
+D0066,T00504,AP,Damage or shortage,15-08-2020,1700,,Open,0
+D0067,T00507,AR,Late delivery penalty,15-08-2020,2000,,Open,0
+D0068,T00510,AP,Advance discrepancy,10-08-2020,1500,16-08-2020,Closed without credit,0
+D0069,T00520,AP,Damage or shortage,15-08-2020,1500,,Open,0
+D0070,T00528,AP,Damage or shortage,14-08-2020,1800,28-08-2020,Closed without credit,0
+D0071,T00564,AP,Damage or shortage,13-08-2020,1800,21-08-2020,Closed without credit,0
+D0072,T00567,AP,Damage or shortage,13-08-2020,765,21-08-2020,Closed without credit,0
+D0073,T00571,AP,Damage or shortage,14-08-2020,600,,Open,0
+D0074,T00580,AP,Damage or shortage,13-08-2020,2200,23-08-2020,Closed without credit,0
+D0075,T00582,AP,Missing or incorrect POD,15-08-2020,1700,28-08-2020,Closed without credit,0
+D0076,T00585,AP,Damage or shortage,12-08-2020,1100,,Open,0
+D0077,T00588,AP,Missing or incorrect POD,14-08-2020,500,31-08-2020,Closed without credit,0
+D0078,T00595,AP,Advance discrepancy,11-08-2020,1100,,Open,0
+D0079,T00596,AR,Late delivery penalty,12-08-2020,735,,Open,0
+D0080,T00602,AP,Damage or shortage,12-08-2020,400,,Open,0
+D0081,T00604,AP,Advance discrepancy,10-08-2020,735,,Open,0
+D0082,T00606,AP,Missing or incorrect POD,14-08-2020,900,,Open,0
+D0083,T00622,AP,Damage or shortage,12-08-2020,1600,,Open,0
+D0084,T00623,AR,Late delivery penalty,12-08-2020,800,19-08-2020,Closed without credit,0
+D0085,T00639,AP,Missing or incorrect POD,14-08-2020,1400,,Open,0
+D0086,T00646,AP,Advance discrepancy,07-08-2020,1700,20-08-2020,Closed without credit,0
+D0087,T00657,AR,Late delivery penalty,11-08-2020,800,17-08-2020,Closed without credit,0
+D0088,T00658,AR,Short payment,30-08-2020,300,,Open,0
+D0089,T00660,AP,Damage or shortage,11-08-2020,1400,18-08-2020,Credit agreed,1400
+D0090,T00669,AP,Damage or shortage,11-08-2020,200,18-08-2020,Credit agreed,200
+D0091,T00673,AP,Advance discrepancy,05-08-2020,1800,14-08-2020,Closed without credit,0
+D0092,T00680,AP,Advance discrepancy,08-08-2020,1500,,Open,0
+D0093,T00687,AP,Advance discrepancy,07-08-2020,2000,,Open,0
+D0094,T00688,AP,Missing or incorrect POD,13-08-2020,900,20-08-2020,Closed without credit,0
+D0095,T00691,AR,Late delivery penalty,11-08-2020,2200,,Open,0
+D0096,T00692,AP,Advance discrepancy,30-07-2020,200,05-08-2020,Closed without credit,0
+D0097,T00699,AP,Advance discrepancy,02-08-2020,700,24-08-2020,Closed without credit,0
+D0098,T00701,AR,Late delivery penalty,11-08-2020,400,,Open,0
+D0099,T00717,AP,Advance discrepancy,08-08-2020,500,29-08-2020,Closed without credit,0
+D0100,T00734,AP,Advance discrepancy,05-08-2020,500,,Open,0
+D0101,T00736,AP,Damage or shortage,08-08-2020,2100,,Open,0
+D0102,T00739,AP,Advance discrepancy,11-07-2020,400,19-07-2020,Closed without credit,0
+D0103,T00752,AR,Late delivery penalty,07-08-2020,1900,,Open,0
+D0104,T00762,AP,Missing or incorrect POD,09-08-2020,660,28-08-2020,Closed without credit,0
+D0105,T00768,AP,Damage or shortage,07-08-2020,1900,,Open,0
+D0106,T00773,AR,Late delivery penalty,07-08-2020,700,12-08-2020,Credit agreed,700
+D0107,T00779,AR,Late delivery penalty,07-08-2020,735,25-08-2020,Credit agreed,735
+D0108,T00786,AR,Late delivery penalty,07-08-2020,400,30-08-2020,Closed without credit,0
+D0109,T00805,AP,Missing or incorrect POD,09-08-2020,1400,19-08-2020,Closed without credit,0
+D0110,T00810,AR,Late delivery penalty,07-08-2020,900,26-08-2020,Credit agreed,900
+D0111,T00832,AP,Advance discrepancy,01-08-2020,800,31-08-2020,Closed without credit,0
+D0112,T00850,AP,Advance discrepancy,31-07-2020,1700,31-08-2020,Closed without credit,0
+D0113,T00877,AP,Missing or incorrect POD,07-08-2020,1000,30-08-2020,Closed without credit,0
+D0114,T00908,AP,Damage or shortage,05-08-2020,1300,,Open,0
+D0115,T00920,AP,Missing or incorrect POD,10-06-2020,600,26-06-2020,Closed without credit,0
+D0116,T00923,AP,Damage or shortage,08-07-2020,825,12-07-2020,Credit agreed,825
+D0117,T00939,AP,Advance discrepancy,01-08-2020,600,,Open,0
+D0118,T00948,AP,Damage or shortage,04-08-2020,1900,,Open,0
+D0119,T00956,AP,Advance discrepancy,29-07-2020,900,26-08-2020,Closed without credit,0
+D0120,T00966,AP,Advance discrepancy,29-07-2020,300,12-08-2020,Closed without credit,0
+D0121,T00968,AP,Advance discrepancy,29-07-2020,1200,23-08-2020,Closed without credit,0
+D0122,T00970,AP,Advance discrepancy,01-06-2020,885,30-06-2020,Closed without credit,0
+D0123,T00975,AR,Short payment,15-08-2020,600,26-08-2020,Credit agreed,600
+D0124,T00986,AP,Advance discrepancy,29-07-2020,900,23-08-2020,Closed without credit,0
+D0125,T00988,AR,Short payment,20-08-2020,1500,28-08-2020,Credit agreed,1500
+D0126,T00996,AP,Missing or incorrect POD,04-08-2020,2000,19-08-2020,Closed without credit,0
+D0127,T00997,AP,Damage or shortage,01-08-2020,1300,23-08-2020,Credit agreed,1300
+D0128,T01008,AP,Missing or incorrect POD,03-08-2020,1300,09-08-2020,Closed without credit,0
+D0129,T01042,AP,Damage or shortage,29-07-2020,615,06-08-2020,Credit agreed,615
+D0130,T01044,AP,Missing or incorrect POD,31-07-2020,600,20-08-2020,Closed without credit,0
+D0131,T01045,AP,Missing or incorrect POD,31-07-2020,1100,31-08-2020,Closed without credit,0
+D0132,T01047,AP,Damage or shortage,30-07-2020,1800,31-08-2020,Closed without credit,0
+D0133,T01050,AP,Damage or shortage,30-07-2020,400,04-08-2020,Closed without credit,0
+D0134,T01056,AP,Advance discrepancy,27-07-2020,1000,18-08-2020,Closed without credit,0
+D0135,T01062,AP,Advance discrepancy,20-07-2020,2100,29-07-2020,Closed without credit,0
+D0136,T01065,AP,Advance discrepancy,21-07-2020,1200,28-07-2020,Closed without credit,0
+D0137,T01071,AP,Damage or shortage,30-07-2020,700,20-08-2020,Credit agreed,700
+D0138,T01074,AP,Missing or incorrect POD,01-08-2020,1100,10-08-2020,Closed without credit,0
+D0139,T01080,AP,Missing or incorrect POD,03-08-2020,2200,,Open,0
+D0140,T01088,AP,Advance discrepancy,30-06-2020,900,25-07-2020,Closed without credit,0
+D0141,T01090,AP,Missing or incorrect POD,13-06-2020,1020,17-06-2020,Closed without credit,0
+D0142,T01101,AP,Damage or shortage,30-07-2020,1300,16-08-2020,Closed without credit,0
+D0143,T01117,AP,Damage or shortage,31-07-2020,1000,24-08-2020,Credit agreed,1000
+D0144,T01118,AP,Damage or shortage,30-07-2020,1700,03-08-2020,Credit agreed,1700
+D0145,T01146,AP,Damage or shortage,29-07-2020,1800,29-08-2020,Credit agreed,1800
+D0146,T01151,AP,Advance discrepancy,09-07-2020,600,29-07-2020,Closed without credit,0
+D0147,T01152,AR,Late delivery penalty,29-07-2020,2000,24-08-2020,Closed without credit,0
+D0148,T01154,AP,Damage or shortage,29-07-2020,1300,26-08-2020,Closed without credit,0
+D0149,T01159,AP,Advance discrepancy,21-07-2020,1900,29-07-2020,Closed without credit,0
+D0150,T01164,AP,Damage or shortage,29-07-2020,2000,19-08-2020,Credit agreed,2000
+D0151,T01174,AP,Advance discrepancy,24-07-2020,700,18-08-2020,Closed without credit,0
+D0152,T01185,AP,Missing or incorrect POD,30-07-2020,900,25-08-2020,Closed without credit,0
+D0153,T01187,AR,Late delivery penalty,28-07-2020,1300,23-08-2020,Credit agreed,1300
+D0154,T01190,AP,Missing or incorrect POD,30-07-2020,900,06-08-2020,Closed without credit,0
+D0155,T01192,AP,Damage or shortage,28-07-2020,1300,06-08-2020,Closed without credit,0
+D0156,T01206,AP,Advance discrepancy,25-07-2020,1900,03-08-2020,Closed without credit,0
+D0157,T01211,AR,Late delivery penalty,28-07-2020,1000,29-08-2020,Closed without credit,0
+D0158,T01214,AP,Missing or incorrect POD,29-07-2020,800,07-08-2020,Closed without credit,0
+D0159,T01216,AR,Short payment,28-08-2020,500,,Open,0
+D0160,T01221,AP,Damage or shortage,28-07-2020,800,29-08-2020,Credit agreed,800
+D0161,T01231,AP,Missing or incorrect POD,29-07-2020,2100,23-08-2020,Closed without credit,0
+D0162,T01237,AP,Advance discrepancy,26-07-2020,1500,30-07-2020,Closed without credit,0
+D0163,T01244,AP,Missing or incorrect POD,29-07-2020,1000,05-08-2020,Closed without credit,0
+D0164,T01252,AP,Missing or incorrect POD,28-07-2020,1900,16-08-2020,Closed without credit,0
+D0165,T01259,AP,Missing or incorrect POD,28-07-2020,2000,27-08-2020,Closed without credit,0
+D0166,T01262,AP,Missing or incorrect POD,28-07-2020,800,02-08-2020,Closed without credit,0
+D0167,T01271,AP,Advance discrepancy,20-07-2020,200,29-07-2020,Closed without credit,0
+D0168,T01281,AP,Missing or incorrect POD,27-07-2020,1100,03-08-2020,Closed without credit,0
+D0169,T01286,AR,Short payment,14-08-2020,1200,,Open,0
+D0170,T01294,AP,Damage or shortage,24-07-2020,400,12-08-2020,Credit agreed,400
+D0171,T01296,AR,Short payment,29-07-2020,1200,18-08-2020,Credit agreed,1200
+D0172,T01297,AP,Damage or shortage,24-07-2020,1200,12-08-2020,Credit agreed,1200
+D0173,T01298,AP,Damage or shortage,24-07-2020,2100,14-08-2020,Closed without credit,0
+D0174,T01300,AP,Damage or shortage,24-07-2020,500,04-08-2020,Closed without credit,0
+D0175,T01306,AR,Late delivery penalty,24-07-2020,1600,03-08-2020,Credit agreed,1600
+D0176,T01316,AR,Short payment,27-08-2020,600,,Open,0
+D0177,T01331,AP,Missing or incorrect POD,25-07-2020,1620,21-08-2020,Closed without credit,0
+D0178,T01339,AP,Damage or shortage,23-07-2020,1300,30-07-2020,Closed without credit,0
+D0179,T01341,AR,Late delivery penalty,24-07-2020,1800,19-08-2020,Closed without credit,0
+D0180,T01342,AR,Late delivery penalty,23-07-2020,300,20-08-2020,Closed without credit,0
+D0181,T01346,AP,Missing or incorrect POD,26-07-2020,1700,24-08-2020,Closed without credit,0
+D0182,T01350,AR,Late delivery penalty,22-07-2020,600,31-07-2020,Credit agreed,600
+D0183,T01358,AP,Missing or incorrect POD,24-07-2020,1500,28-07-2020,Closed without credit,0
+D0184,T01366,AR,Late delivery penalty,23-07-2020,1900,15-08-2020,Credit agreed,1900
+D0185,T01369,AP,Advance discrepancy,21-07-2020,1665,28-07-2020,Closed without credit,0
+D0186,T01372,AP,Missing or incorrect POD,25-07-2020,1600,22-08-2020,Closed without credit,0
+D0187,T01380,AP,Damage or shortage,22-07-2020,1700,12-08-2020,Credit agreed,1700
+D0188,T01384,AR,Late delivery penalty,23-07-2020,1600,01-08-2020,Closed without credit,0
+D0189,T01396,AP,Missing or incorrect POD,23-07-2020,2200,12-08-2020,Closed without credit,0
+D0190,T01410,AP,Missing or incorrect POD,23-07-2020,1620,13-08-2020,Closed without credit,0
+D0191,T01415,AP,Advance discrepancy,20-07-2020,500,14-08-2020,Closed without credit,0
+D0192,T01419,AP,Missing or incorrect POD,23-07-2020,2000,09-08-2020,Closed without credit,0
+D0193,T01422,AP,Damage or shortage,20-07-2020,700,14-08-2020,Closed without credit,0
+D0194,T01425,AP,Damage or shortage,21-07-2020,400,16-08-2020,Credit agreed,400
+D0195,T01438,AP,Damage or shortage,21-07-2020,1100,21-08-2020,Closed without credit,0
+D0196,T01455,AR,Short payment,11-08-2020,1600,28-08-2020,Credit agreed,1600
+D0197,T01463,AR,Short payment,07-08-2020,1100,,Open,0
+D0198,T01472,AR,Short payment,04-08-2020,400,23-08-2020,Closed without credit,0
+D0199,T01475,AP,Damage or shortage,18-07-2020,500,15-08-2020,Closed without credit,0
+D0200,T01476,AP,Missing or incorrect POD,20-07-2020,200,27-07-2020,Closed without credit,0
+D0201,T01482,AP,Missing or incorrect POD,21-07-2020,1200,15-08-2020,Closed without credit,0
+D0202,T01483,AR,Short payment,22-08-2020,690,31-08-2020,Closed without credit,0
+D0203,T01484,AP,Damage or shortage,13-07-2020,200,20-07-2020,Closed without credit,0
+D0204,T01495,AP,Missing or incorrect POD,19-07-2020,2100,30-07-2020,Closed without credit,0
+D0205,T01503,AR,Short payment,04-08-2020,700,31-08-2020,Credit agreed,700
+D0206,T01504,AP,Advance discrepancy,11-07-2020,900,10-08-2020,Closed without credit,0
+D0207,T01505,AR,Short payment,04-08-2020,1600,30-08-2020,Closed without credit,0
+D0208,T01506,AR,Short payment,03-08-2020,900,,Open,0
+D0209,T01510,AP,Missing or incorrect POD,19-07-2020,1100,16-08-2020,Closed without credit,0
+D0210,T01511,AP,Missing or incorrect POD,19-07-2020,2100,16-08-2020,Closed without credit,0
+D0211,T01513,AP,Damage or shortage,17-07-2020,1100,04-08-2020,Credit agreed,1100
+D0212,T01516,AP,Damage or shortage,17-07-2020,200,06-08-2020,Credit agreed,200
+D0213,T01519,AP,Damage or shortage,16-07-2020,2000,30-07-2020,Closed without credit,0
+D0214,T01522,AP,Missing or incorrect POD,18-07-2020,1500,01-08-2020,Closed without credit,0
+D0215,T01539,AR,Short payment,16-08-2020,700,29-08-2020,Credit agreed,700
+D0216,T01545,AR,Late delivery penalty,15-07-2020,1700,30-07-2020,Credit agreed,1700
+D0217,T01547,AR,Short payment,31-07-2020,800,20-08-2020,Credit agreed,800
+D0218,T01553,AR,Short payment,17-08-2020,1300,,Open,0
+D0219,T01554,AR,Late delivery penalty,15-07-2020,1200,13-08-2020,Credit agreed,1200
+D0220,T01558,AR,Late delivery penalty,16-07-2020,1500,08-08-2020,Closed without credit,0
+D0221,T01568,AR,Late delivery penalty,14-07-2020,800,05-08-2020,Credit agreed,800
+D0222,T01571,AR,Late delivery penalty,14-07-2020,1600,09-08-2020,Closed without credit,0
+D0223,T01577,AP,Advance discrepancy,17-06-2020,400,15-07-2020,Closed without credit,0
+D0224,T01579,AR,Late delivery penalty,14-07-2020,700,25-07-2020,Closed without credit,0
+D0225,T01587,AR,Short payment,16-08-2020,2200,,Open,0
+D0226,T01596,AR,Short payment,16-08-2020,1300,,Open,0
+D0227,T01607,AP,Advance discrepancy,08-07-2020,2100,25-07-2020,Closed without credit,0
+D0228,T01612,AP,Missing or incorrect POD,15-07-2020,700,23-07-2020,Closed without credit,0
+D0229,T01615,AR,Short payment,02-08-2020,1300,07-08-2020,Closed without credit,0
+D0230,T01616,AR,Short payment,30-07-2020,1400,12-08-2020,Closed without credit,0
+D0231,T01620,AP,Advance discrepancy,09-07-2020,400,03-08-2020,Closed without credit,0
+D0232,T01647,AR,Late delivery penalty,10-07-2020,1200,27-07-2020,Closed without credit,0
+D0233,T01649,AR,Short payment,15-08-2020,1800,,Open,0
+D0234,T01653,AP,Missing or incorrect POD,10-07-2020,2010,17-07-2020,Closed without credit,0
+D0235,T01655,AP,Damage or shortage,11-07-2020,200,17-07-2020,Credit agreed,200
+D0236,T01674,AP,Missing or incorrect POD,10-07-2020,1700,10-08-2020,Closed without credit,0
+D0237,T01676,AP,Damage or shortage,08-07-2020,2100,06-08-2020,Closed without credit,0
+D0238,T01684,AP,Missing or incorrect POD,09-07-2020,1200,25-07-2020,Closed without credit,0
+D0239,T01691,AR,Short payment,09-08-2020,1500,,Open,0
+D0240,T01697,AP,Damage or shortage,07-07-2020,600,21-07-2020,Closed without credit,0
+D0241,T01702,AR,Short payment,08-08-2020,700,17-08-2020,Closed without credit,0
+D0242,T01714,AP,Missing or incorrect POD,06-07-2020,2200,11-07-2020,Closed without credit,0
+D0243,T01717,AR,Late delivery penalty,06-07-2020,800,26-07-2020,Closed without credit,0
+D0244,T01735,AP,Missing or incorrect POD,05-07-2020,1000,23-07-2020,Closed without credit,0
+D0245,T01737,AP,Missing or incorrect POD,05-07-2020,1800,19-07-2020,Closed without credit,0
+D0246,T01741,AP,Advance discrepancy,27-06-2020,735,04-07-2020,Closed without credit,0
+D0247,T01765,AP,Missing or incorrect POD,10-07-2020,700,08-08-2020,Closed without credit,0
+D0248,T01770,AP,Damage or shortage,29-06-2020,1800,13-07-2020,Credit agreed,1800
+D0249,T01772,AR,Short payment,17-07-2020,1800,17-08-2020,Closed without credit,0
+D0250,T01775,AP,Advance discrepancy,23-06-2020,1000,01-07-2020,Closed without credit,0
+D0251,T01781,AP,Damage or shortage,26-06-2020,1000,11-07-2020,Credit agreed,1000
+D0252,T01782,AP,Missing or incorrect POD,28-06-2020,2000,12-07-2020,Closed without credit,0
+D0253,T01787,AP,Advance discrepancy,23-06-2020,735,27-06-2020,Closed without credit,0
+D0254,T01793,AP,Damage or shortage,26-06-2020,200,25-07-2020,Credit agreed,200
+D0255,T01826,AP,Damage or shortage,22-06-2020,800,22-07-2020,Credit agreed,800
+D0256,T01832,AP,Advance discrepancy,15-06-2020,1400,11-07-2020,Closed without credit,0
+D0257,T01842,AP,Damage or shortage,20-06-2020,1900,06-07-2020,Closed without credit,0
+D0258,T01843,AR,Short payment,23-07-2020,300,18-08-2020,Closed without credit,0
+D0259,T01856,AP,Damage or shortage,20-06-2020,2200,15-07-2020,Credit agreed,2200
+D0260,T01859,AP,Missing or incorrect POD,20-06-2020,1900,25-06-2020,Closed without credit,0
+D0261,T01867,AR,Short payment,22-07-2020,2200,01-08-2020,Credit agreed,2200
+D0262,T01869,AP,Advance discrepancy,17-06-2020,1200,24-06-2020,Closed without credit,0
+D0263,T01873,AP,Missing or incorrect POD,21-06-2020,1700,14-07-2020,Closed without credit,0
+D0264,T01879,AP,Advance discrepancy,12-06-2020,900,09-07-2020,Closed without credit,0
+D0265,T01881,AR,Short payment,09-07-2020,1200,10-08-2020,Closed without credit,0
+D0266,T01900,AP,Advance discrepancy,11-06-2020,1500,26-06-2020,Closed without credit,0
+D0267,T01924,AP,Advance discrepancy,02-06-2020,1100,12-06-2020,Closed without credit,0
+D0268,T01926,AP,Damage or shortage,19-06-2020,1700,20-07-2020,Credit agreed,1700
+D0269,T01936,AP,Missing or incorrect POD,21-06-2020,1500,13-07-2020,Closed without credit,0
+D0270,T01941,AR,Short payment,23-07-2020,1400,10-08-2020,Closed without credit,0
+D0271,T01952,AP,Missing or incorrect POD,20-06-2020,400,13-07-2020,Closed without credit,0
+D0272,T01960,AR,Short payment,19-07-2020,1800,29-07-2020,Closed without credit,0
+D0273,T01962,AR,Short payment,19-07-2020,1500,05-08-2020,Closed without credit,0
+D0274,T01963,AP,Damage or shortage,15-06-2020,500,06-07-2020,Credit agreed,500
+D0275,T01965,AP,Damage or shortage,12-06-2020,990,14-07-2020,Closed without credit,0
+D0276,T01971,AP,Missing or incorrect POD,10-06-2020,1020,07-07-2020,Closed without credit,0
+D0277,T01975,AR,Late delivery penalty,08-06-2020,200,25-06-2020,Closed without credit,0
+D0278,T01981,AR,Late delivery penalty,05-06-2020,1600,03-07-2020,Credit agreed,1600
+D0279,T01996,AR,Short payment,05-07-2020,1500,23-07-2020,Closed without credit,0
+D0280,T02021,AR,Short payment,21-04-2020,1020,23-05-2020,Closed without credit,0
+D0281,T02023,AP,Advance discrepancy,14-03-2020,990,26-03-2020,Closed without credit,0
+D0282,T02068,AR,Short payment,09-03-2020,870,28-03-2020,Closed without credit,0
+D0283,T02076,AP,Damage or shortage,05-02-2020,1200,19-02-2020,Credit agreed,1200
+D0284,T02084,AP,Missing or incorrect POD,07-02-2020,990,09-03-2020,Closed without credit,0
+D0285,T02089,AP,Missing or incorrect POD,07-02-2020,750,28-02-2020,Closed without credit,0
+D0286,T02103,AP,Advance discrepancy,01-02-2020,700,20-02-2020,Closed without credit,0
+D0287,T02105,AP,Damage or shortage,04-02-2020,990,02-03-2020,Closed without credit,0
+D0288,T02107,AP,Advance discrepancy,01-02-2020,825,21-02-2020,Closed without credit,0
+D0289,T02113,AR,Short payment,11-03-2020,1200,21-03-2020,Closed without credit,0
+D0290,T02117,AP,Missing or incorrect POD,06-02-2020,400,18-02-2020,Closed without credit,0
+D0291,T02121,AR,Short payment,10-03-2020,750,17-03-2020,Closed without credit,0
+D0292,T02123,AP,Damage or shortage,03-02-2020,1400,21-02-2020,Closed without credit,0
+D0293,T02147,AP,Advance discrepancy,27-01-2020,1020,10-02-2020,Closed without credit,0
+D0294,T02149,AP,Damage or shortage,01-02-2020,500,17-02-2020,Closed without credit,0
+D0295,T02154,AR,Short payment,03-03-2020,1020,26-03-2020,Credit agreed,1020
+D0296,T02175,AR,Short payment,04-03-2020,1100,04-04-2020,Credit agreed,1100
+D0297,T02180,AP,Damage or shortage,31-01-2020,1100,06-02-2020,Credit agreed,1100
+D0298,T02181,AP,Missing or incorrect POD,02-02-2020,900,15-02-2020,Closed without credit,0
+D0299,T02186,AP,Missing or incorrect POD,01-02-2020,1300,15-02-2020,Closed without credit,0
+D0300,T02187,AR,Late delivery penalty,30-01-2020,1700,11-02-2020,Closed without credit,0
+D0301,T02199,AP,Damage or shortage,30-01-2020,700,10-02-2020,Closed without credit,0
+D0302,T02201,AR,Short payment,03-03-2020,500,19-03-2020,Credit agreed,500
+D0303,T02208,AR,Short payment,29-02-2020,1770,06-03-2020,Closed without credit,0
+D0304,T02211,AR,Late delivery penalty,29-01-2020,615,01-03-2020,Closed without credit,0
+D0305,T02215,AR,Late delivery penalty,29-01-2020,615,19-02-2020,Closed without credit,0
+D0306,T02217,AR,Short payment,02-03-2020,300,15-03-2020,Credit agreed,300
+D0307,T02239,AR,Late delivery penalty,27-01-2020,705,20-02-2020,Credit agreed,705
+D0308,T02243,AP,Damage or shortage,27-01-2020,705,14-02-2020,Closed without credit,0
+D0309,T02250,AR,Late delivery penalty,25-01-2020,1000,30-01-2020,Closed without credit,0
+D0310,T02254,AP,Advance discrepancy,30-12-2019,600,09-01-2020,Closed without credit,0
+D0311,T02265,AP,Damage or shortage,23-01-2020,700,06-02-2020,Credit agreed,700
+D0312,T02270,AP,Missing or incorrect POD,25-01-2020,1200,14-02-2020,Closed without credit,0
+D0313,T02271,AP,Missing or incorrect POD,25-01-2020,1500,10-02-2020,Closed without credit,0
+D0314,T02283,AP,Damage or shortage,23-01-2020,700,28-01-2020,Credit agreed,700
+D0315,T02288,AP,Missing or incorrect POD,25-01-2020,2100,21-02-2020,Closed without credit,0
+D0316,T02297,AP,Advance discrepancy,22-01-2020,1005,28-01-2020,Closed without credit,0
+D0317,T02303,AP,Damage or shortage,22-01-2020,1590,17-02-2020,Closed without credit,0
+D0318,T02315,AR,Late delivery penalty,21-01-2020,885,04-02-2020,Credit agreed,885
+D0319,T02330,AP,Missing or incorrect POD,22-01-2020,735,04-02-2020,Closed without credit,0
+D0320,T02336,AP,Advance discrepancy,28-12-2019,705,19-01-2020,Closed without credit,0
+D0321,T02344,AP,Damage or shortage,17-01-2020,1290,17-02-2020,Credit agreed,1290
+D0322,T02346,AP,Missing or incorrect POD,19-01-2020,800,13-02-2020,Closed without credit,0
+D0323,T02358,AR,Late delivery penalty,14-01-2020,200,06-02-2020,Closed without credit,0
+D0324,T02377,AP,Advance discrepancy,10-01-2020,700,10-02-2020,Closed without credit,0
+D0325,T02390,AP,Advance discrepancy,31-12-2019,1200,04-01-2020,Closed without credit,0
+D0326,T02397,AP,Damage or shortage,10-01-2020,765,01-02-2020,Credit agreed,765
+D0327,T02426,AR,Late delivery penalty,09-01-2020,765,27-01-2020,Closed without credit,0
+D0328,T02430,AR,Short payment,11-02-2020,1500,26-02-2020,Closed without credit,0
+D0329,T02431,AR,Short payment,11-02-2020,2000,29-02-2020,Credit agreed,2000
+D0330,T02453,AR,Short payment,10-02-2020,735,09-03-2020,Credit agreed,735
+D0331,T02468,AP,Missing or incorrect POD,08-01-2020,840,25-01-2020,Closed without credit,0
+D0332,T02470,AP,Advance discrepancy,31-12-2019,1600,05-01-2020,Closed without credit,0
+D0333,T02475,AP,Damage or shortage,06-01-2020,855,07-02-2020,Credit agreed,855
+D0334,T02478,AP,Advance discrepancy,22-12-2019,705,01-01-2020,Closed without credit,0
+D0335,T02489,AR,Late delivery penalty,06-01-2020,600,27-01-2020,Credit agreed,600
+D0336,T02493,AR,Late delivery penalty,06-01-2020,1410,21-01-2020,Credit agreed,1410
+D0337,T02494,AR,Late delivery penalty,06-01-2020,300,23-01-2020,Credit agreed,300
+D0338,T02497,AP,Missing or incorrect POD,07-01-2020,885,17-01-2020,Closed without credit,0
+D0339,T02503,AP,Damage or shortage,05-01-2020,400,17-01-2020,Credit agreed,400
+D0340,T02506,AP,Advance discrepancy,30-12-2019,735,17-01-2020,Closed without credit,0
+D0341,T02509,AR,Late delivery penalty,06-01-2020,1700,07-02-2020,Closed without credit,0
+D0342,T02510,AR,Late delivery penalty,06-01-2020,1200,25-01-2020,Closed without credit,0
+D0343,T02513,AR,Short payment,06-02-2020,885,13-02-2020,Closed without credit,0
+D0344,T02514,AP,Advance discrepancy,26-12-2019,885,08-01-2020,Closed without credit,0
+D0345,T02516,AR,Short payment,08-02-2020,500,06-03-2020,Closed without credit,0
+D0346,T02518,AR,Short payment,08-02-2020,300,18-02-2020,Closed without credit,0
+D0347,T02521,AR,Late delivery penalty,05-01-2020,900,10-01-2020,Credit agreed,900
+D0348,T02536,AP,Missing or incorrect POD,05-01-2020,900,26-01-2020,Closed without credit,0
+D0349,T02558,AP,Missing or incorrect POD,03-01-2020,990,07-01-2020,Closed without credit,0
+D0350,T02560,AP,Damage or shortage,01-01-2020,800,14-01-2020,Closed without credit,0
+D0351,T02561,AR,Late delivery penalty,01-01-2020,870,24-01-2020,Closed without credit,0
+D0352,T02584,AR,Late delivery penalty,31-12-2019,1700,26-01-2020,Closed without credit,0
+D0353,T02588,AR,Short payment,02-02-2020,800,05-03-2020,Closed without credit,0
+D0354,T02589,AP,Missing or incorrect POD,01-01-2020,840,02-02-2020,Closed without credit,0
+D0355,T02605,AP,Missing or incorrect POD,30-12-2019,750,21-01-2020,Closed without credit,0
+D0356,T02609,AR,Late delivery penalty,28-12-2019,700,23-01-2020,Credit agreed,700
+D0357,T02611,AR,Short payment,29-01-2020,705,12-02-2020,Closed without credit,0
+D0358,T02612,AP,Advance discrepancy,20-12-2019,700,09-01-2020,Closed without credit,0
+D0359,T02615,AR,Late delivery penalty,27-12-2019,700,23-01-2020,Closed without credit,0
+D0360,T02616,AR,Short payment,31-01-2020,765,05-02-2020,Credit agreed,765
+D0361,T02627,AR,Late delivery penalty,27-12-2019,600,31-12-2019,Closed without credit,0
+D0362,T02629,AR,Short payment,30-01-2020,1575,06-02-2020,Closed without credit,0
+D0363,T02636,AR,Late delivery penalty,27-12-2019,1575,08-01-2020,Credit agreed,1575
+D0364,T02640,AR,Short payment,29-01-2020,735,25-02-2020,Closed without credit,0
+D0365,T02645,AR,Short payment,27-01-2020,700,04-02-2020,Closed without credit,0
+D0366,T02649,AP,Missing or incorrect POD,28-12-2019,1035,07-01-2020,Closed without credit,0
+D0367,T02651,AR,Short payment,31-01-2020,990,19-02-2020,Credit agreed,990
+D0368,T02658,AP,Advance discrepancy,19-12-2019,1600,17-01-2020,Closed without credit,0
+D0369,T02660,AP,Advance discrepancy,19-12-2019,800,06-01-2020,Closed without credit,0
+D0370,T02668,AR,Late delivery penalty,26-12-2019,700,15-01-2020,Credit agreed,700
+D0371,T02688,AP,Missing or incorrect POD,27-12-2019,945,19-01-2020,Closed without credit,0
+D0372,T02692,AP,Damage or shortage,25-12-2019,765,25-01-2020,Credit agreed,765
+D0373,T02701,AP,Advance discrepancy,19-12-2019,1000,15-01-2020,Closed without credit,0
+D0374,T02711,AP,Advance discrepancy,17-12-2019,900,18-01-2020,Closed without credit,0
+D0375,T02714,AR,Short payment,24-01-2020,400,29-01-2020,Credit agreed,400
+D0376,T02719,AR,Late delivery penalty,23-12-2019,615,31-12-2019,Credit agreed,615
+D0377,T02721,AR,Late delivery penalty,23-12-2019,300,23-01-2020,Credit agreed,300
+D0378,T02723,AP,Advance discrepancy,19-12-2019,700,30-12-2019,Closed without credit,0
+D0379,T02732,AP,Missing or incorrect POD,23-12-2019,765,05-01-2020,Closed without credit,0
+D0380,T02741,AR,Late delivery penalty,21-12-2019,1770,16-01-2020,Closed without credit,0
+D0381,T02746,AP,Damage or shortage,21-12-2019,400,05-01-2020,Credit agreed,400
+D0382,T02747,AR,Late delivery penalty,21-12-2019,810,17-01-2020,Credit agreed,810
+D0383,T02750,AR,Short payment,23-01-2020,705,24-02-2020,Closed without credit,0
+D0384,T02752,AP,Damage or shortage,20-12-2019,200,15-01-2020,Credit agreed,200
+D0385,T02753,AR,Late delivery penalty,20-12-2019,300,04-01-2020,Credit agreed,300
+D0386,T02796,AP,Damage or shortage,16-12-2019,400,13-01-2020,Closed without credit,0
+D0387,T02808,AP,Advance discrepancy,13-12-2019,870,05-01-2020,Closed without credit,0
+D0388,T02815,AP,Advance discrepancy,16-12-2019,400,06-01-2020,Closed without credit,0
+D0389,T02816,AR,Short payment,20-01-2020,1000,15-02-2020,Credit agreed,1000
+D0390,T02821,AP,Missing or incorrect POD,18-12-2019,400,25-12-2019,Closed without credit,0
+D0391,T02827,AR,Short payment,19-01-2020,900,17-02-2020,Credit agreed,900
+D0392,T02833,AP,Missing or incorrect POD,16-12-2019,200,11-01-2020,Closed without credit,0
+D0393,T02870,AR,Short payment,13-01-2020,700,28-01-2020,Credit agreed,700
+D0394,T02899,AP,Missing or incorrect POD,10-12-2019,1000,06-01-2020,Closed without credit,0
+D0395,T02901,AP,Missing or incorrect POD,10-12-2019,1700,03-01-2020,Closed without credit,0
+D0396,T02907,AP,Damage or shortage,08-12-2019,700,24-12-2019,Closed without credit,0
+D0397,T02921,AP,Missing or incorrect POD,10-12-2019,1700,07-01-2020,Closed without credit,0
+D0398,T02928,AR,Short payment,10-01-2020,1000,19-01-2020,Closed without credit,0
+D0399,T02930,AP,Missing or incorrect POD,10-12-2019,1770,22-12-2019,Closed without credit,0
+D0400,T02932,AR,Short payment,10-01-2020,645,27-01-2020,Credit agreed,645
+D0401,T02933,AP,Damage or shortage,08-12-2019,1400,12-12-2019,Closed without credit,0
+D0402,T02934,AP,Missing or incorrect POD,10-12-2019,1980,14-12-2019,Closed without credit,0
+D0403,T02938,AP,Advance discrepancy,28-11-2019,1575,05-12-2019,Closed without credit,0
+D0404,T02950,AP,Missing or incorrect POD,09-12-2019,1200,27-12-2019,Closed without credit,0
+D0405,T02954,AR,Late delivery penalty,07-12-2019,500,12-12-2019,Credit agreed,500
+D0406,T02968,AR,Short payment,08-01-2020,700,24-01-2020,Credit agreed,700
+D0407,T02989,AP,Missing or incorrect POD,08-12-2019,1700,25-12-2019,Closed without credit,0
+D0408,T02992,AP,Missing or incorrect POD,07-12-2019,840,21-12-2019,Closed without credit,0
+D0409,T02993,AP,Damage or shortage,05-12-2019,705,12-12-2019,Credit agreed,705
+D0410,T02995,AP,Advance discrepancy,04-12-2019,1000,11-12-2019,Closed without credit,0
+D0411,T03005,AR,Short payment,07-01-2020,400,17-01-2020,Credit agreed,400
+D0412,T03011,AP,Damage or shortage,04-12-2019,915,05-01-2020,Closed without credit,0
+D0413,T03012,AP,Missing or incorrect POD,05-12-2019,800,04-01-2020,Closed without credit,0
+D0414,T03025,AP,Missing or incorrect POD,05-12-2019,600,25-12-2019,Closed without credit,0
+D0415,T03034,AP,Missing or incorrect POD,05-12-2019,700,12-12-2019,Closed without credit,0
+D0416,T03037,AR,Late delivery penalty,03-12-2019,765,01-01-2020,Credit agreed,765
+D0417,T03045,AP,Missing or incorrect POD,04-12-2019,615,04-01-2020,Closed without credit,0
+D0418,T03049,AP,Damage or shortage,02-12-2019,400,27-12-2019,Closed without credit,0
+D0419,T03057,AR,Late delivery penalty,01-12-2019,1000,28-12-2019,Closed without credit,0
+D0420,T03060,AR,Late delivery penalty,01-12-2019,885,08-12-2019,Credit agreed,885
+D0421,T03068,AP,Damage or shortage,01-12-2019,1000,22-12-2019,Credit agreed,1000
+D0422,T03077,AR,Late delivery penalty,30-11-2019,765,04-12-2019,Credit agreed,765
+D0423,T03081,AP,Advance discrepancy,16-11-2019,1400,24-11-2019,Closed without credit,0
+D0424,T03085,AP,Missing or incorrect POD,01-12-2019,990,06-12-2019,Closed without credit,0
+D0425,T03093,AR,Late delivery penalty,29-11-2019,840,26-12-2019,Credit agreed,840
+D0426,T03123,AR,Late delivery penalty,28-11-2019,705,30-12-2019,Closed without credit,0
+D0427,T03131,AR,Late delivery penalty,28-11-2019,765,21-12-2019,Credit agreed,765
+D0428,T03135,AR,Short payment,29-12-2019,400,26-01-2020,Closed without credit,0
+D0429,T03137,AR,Short payment,03-01-2020,400,26-01-2020,Closed without credit,0
+D0430,T03139,AR,Short payment,30-12-2019,1020,15-01-2020,Credit agreed,1020
+D0431,T03149,AR,Short payment,31-12-2019,2000,12-01-2020,Closed without credit,0
+D0432,T03150,AR,Short payment,27-12-2019,705,19-01-2020,Credit agreed,705
+D0433,T03152,AR,Short payment,29-12-2019,1020,06-01-2020,Closed without credit,0
+D0434,T03162,AP,Damage or shortage,25-11-2019,600,13-12-2019,Credit agreed,600
+D0435,T03165,AR,Late delivery penalty,25-11-2019,870,06-12-2019,Credit agreed,870
+D0436,T03170,AR,Short payment,30-12-2019,900,16-01-2020,Credit agreed,900
+D0437,T03178,AP,Missing or incorrect POD,26-11-2019,810,07-12-2019,Closed without credit,0
+D0438,T03198,AR,Late delivery penalty,23-11-2019,400,01-12-2019,Credit agreed,400
+D0439,T03200,AR,Short payment,28-12-2019,600,17-01-2020,Credit agreed,600
+D0440,T03204,AP,Advance discrepancy,07-11-2019,600,24-11-2019,Closed without credit,0
+D0441,T03212,AP,Damage or shortage,22-11-2019,705,27-11-2019,Closed without credit,0
+D0442,T03215,AR,Short payment,26-12-2019,1000,13-01-2020,Closed without credit,0
+D0443,T03216,AP,Advance discrepancy,15-11-2019,765,02-12-2019,Closed without credit,0
+D0444,T03220,AR,Late delivery penalty,22-11-2019,990,13-12-2019,Credit agreed,990
+D0445,T03241,AP,Missing or incorrect POD,22-11-2019,705,23-12-2019,Closed without credit,0
+D0446,T03250,AR,Late delivery penalty,20-11-2019,705,10-12-2019,Credit agreed,705
+D0447,T03251,AR,Late delivery penalty,20-11-2019,705,01-12-2019,Closed without credit,0
+D0448,T03258,AP,Advance discrepancy,14-11-2019,1770,06-12-2019,Closed without credit,0
+D0449,T03260,AP,Advance discrepancy,14-11-2019,300,22-11-2019,Closed without credit,0
+D0450,T03262,AP,Damage or shortage,20-11-2019,705,22-12-2019,Closed without credit,0
+D0451,T03274,AP,Missing or incorrect POD,22-11-2019,700,03-12-2019,Closed without credit,0
+D0452,T03297,AP,Advance discrepancy,12-11-2019,600,13-12-2019,Closed without credit,0
+D0453,T03299,AR,Short payment,23-12-2019,990,04-01-2020,Closed without credit,0
+D0454,T03304,AP,Missing or incorrect POD,21-11-2019,810,08-12-2019,Closed without credit,0
+D0455,T03306,AP,Advance discrepancy,25-10-2019,765,01-11-2019,Closed without credit,0
+D0456,T03318,AP,Advance discrepancy,14-11-2019,705,27-11-2019,Closed without credit,0
+D0457,T03321,AR,Short payment,23-12-2019,705,22-01-2020,Closed without credit,0
+D0458,T03322,AR,Late delivery penalty,19-11-2019,870,02-12-2019,Closed without credit,0
+D0459,T03326,AR,Short payment,23-12-2019,1200,30-12-2019,Closed without credit,0
+D0460,T03327,AR,Short payment,22-12-2019,1400,11-01-2020,Closed without credit,0
+D0461,T03332,AP,Damage or shortage,19-11-2019,400,03-12-2019,Closed without credit,0
+D0462,T03333,AP,Damage or shortage,19-11-2019,705,13-12-2019,Credit agreed,705
+D0463,T03337,AR,Late delivery penalty,19-11-2019,400,19-12-2019,Credit agreed,400
+D0464,T03348,AR,Short payment,23-12-2019,840,09-01-2020,Credit agreed,840
+D0465,T03352,AR,Short payment,19-12-2019,705,04-01-2020,Closed without credit,0
+D0466,T03354,AP,Missing or incorrect POD,20-11-2019,705,28-11-2019,Closed without credit,0
+D0467,T03369,AP,Missing or incorrect POD,18-11-2019,870,16-12-2019,Closed without credit,0
+D0468,T03373,AP,Missing or incorrect POD,18-11-2019,1065,17-12-2019,Closed without credit,0
+D0469,T03381,AP,Damage or shortage,16-11-2019,705,28-11-2019,Credit agreed,705
+D0470,T03384,AP,Missing or incorrect POD,18-11-2019,400,23-11-2019,Closed without credit,0
+D0471,T03394,AR,Late delivery penalty,16-11-2019,810,05-12-2019,Closed without credit,0
+D0472,T03400,AP,Damage or shortage,16-11-2019,400,16-12-2019,Closed without credit,0
+D0473,T03402,AR,Short payment,21-12-2019,1200,22-01-2020,Credit agreed,1200
+D0474,T03404,AP,Damage or shortage,16-11-2019,1700,28-11-2019,Closed without credit,0
+D0475,T03405,AP,Advance discrepancy,25-10-2019,645,01-11-2019,Closed without credit,0
+D0476,T03423,AP,Advance discrepancy,25-10-2019,500,26-11-2019,Closed without credit,0
+D0477,T03426,AP,Damage or shortage,14-11-2019,915,22-11-2019,Credit agreed,915
+D0478,T03432,AP,Missing or incorrect POD,16-11-2019,400,15-12-2019,Closed without credit,0
+D0479,T03439,AP,Advance discrepancy,30-10-2019,705,01-12-2019,Closed without credit,0
+D0480,T03446,AR,Late delivery penalty,14-11-2019,705,21-11-2019,Closed without credit,0
+D0481,T03447,AP,Damage or shortage,14-11-2019,705,18-11-2019,Credit agreed,705
+D0482,T03449,AR,Short payment,18-12-2019,705,24-12-2019,Closed without credit,0
+D0483,T03450,AP,Damage or shortage,14-11-2019,705,01-12-2019,Credit agreed,705
+D0484,T03453,AR,Short payment,17-12-2019,705,22-12-2019,Closed without credit,0
+D0485,T03455,AP,Missing or incorrect POD,16-11-2019,750,29-11-2019,Closed without credit,0
+D0486,T03456,AR,Short payment,17-12-2019,870,29-12-2019,Closed without credit,0
+D0487,T03458,AP,Advance discrepancy,12-11-2019,600,13-12-2019,Closed without credit,0
+D0488,T03478,AP,Damage or shortage,13-11-2019,870,08-12-2019,Closed without credit,0
+D0489,T03481,AR,Late delivery penalty,13-11-2019,300,11-12-2019,Credit agreed,300
+D0490,T03483,AP,Damage or shortage,12-11-2019,2000,01-12-2019,Closed without credit,0
+D0491,T03484,AP,Advance discrepancy,11-11-2019,870,05-12-2019,Closed without credit,0
+D0492,T03487,AP,Missing or incorrect POD,14-11-2019,690,08-12-2019,Closed without credit,0
+D0493,T03509,AP,Advance discrepancy,01-11-2019,705,26-11-2019,Closed without credit,0
+D0494,T03514,AP,Missing or incorrect POD,13-11-2019,300,07-12-2019,Closed without credit,0
+D0495,T03517,AP,Advance discrepancy,07-11-2019,765,17-11-2019,Closed without credit,0
+D0496,T03520,AP,Advance discrepancy,07-11-2019,700,07-12-2019,Closed without credit,0
+D0497,T03544,AR,Short payment,13-12-2019,1590,18-12-2019,Credit agreed,1590
+D0498,T03550,AR,Late delivery penalty,09-11-2019,945,11-12-2019,Closed without credit,0
+D0499,T03558,AR,Late delivery penalty,09-11-2019,720,13-11-2019,Credit agreed,720
+D0500,T03565,AP,Missing or incorrect POD,11-11-2019,720,16-11-2019,Closed without credit,0
+D0501,T03571,AP,Missing or incorrect POD,10-11-2019,705,29-11-2019,Closed without credit,0
+D0502,T03579,AP,Advance discrepancy,07-11-2019,1020,04-12-2019,Closed without credit,0
+D0503,T03581,AR,Late delivery penalty,08-11-2019,1020,29-11-2019,Credit agreed,1020
+D0504,T03583,AP,Missing or incorrect POD,10-11-2019,500,25-11-2019,Closed without credit,0
+D0505,T03598,AP,Advance discrepancy,18-10-2019,870,02-11-2019,Closed without credit,0
+D0506,T03615,AP,Missing or incorrect POD,10-11-2019,1020,17-11-2019,Closed without credit,0
+D0507,T03618,AR,Short payment,10-12-2019,705,05-01-2020,Closed without credit,0
+D0508,T03629,AR,Late delivery penalty,08-11-2019,1020,21-11-2019,Credit agreed,1020
+D0509,T03630,AR,Short payment,13-12-2019,735,08-01-2020,Credit agreed,735
+D0510,T03638,AP,Damage or shortage,08-11-2019,1020,08-12-2019,Credit agreed,1020
+D0511,T03656,AR,Late delivery penalty,08-11-2019,705,27-11-2019,Credit agreed,705
+D0512,T03669,AP,Advance discrepancy,30-10-2019,200,07-11-2019,Closed without credit,0
+D0513,T03697,AR,Late delivery penalty,23-10-2019,400,13-11-2019,Credit agreed,400
+D0514,T03705,AR,Late delivery penalty,23-10-2019,735,12-11-2019,Closed without credit,0
+D0515,T03712,AR,Short payment,28-11-2019,1200,05-12-2019,Credit agreed,1200
+D0516,T03720,AP,Advance discrepancy,17-10-2019,400,06-11-2019,Closed without credit,0
+D0517,T03727,AP,Missing or incorrect POD,25-10-2019,750,01-11-2019,Closed without credit,0
+D0518,T03728,AP,Damage or shortage,23-10-2019,750,09-11-2019,Credit agreed,750
+D0519,T03740,AP,Damage or shortage,23-10-2019,200,04-11-2019,Closed without credit,0
+D0520,T03742,AP,Missing or incorrect POD,24-10-2019,800,23-11-2019,Closed without credit,0
+D0521,T03746,AP,Missing or incorrect POD,24-10-2019,1020,09-11-2019,Closed without credit,0
+D0522,T03749,AP,Damage or shortage,22-10-2019,1300,04-11-2019,Closed without credit,0
+D0523,T03756,AP,Damage or shortage,21-10-2019,1020,04-11-2019,Closed without credit,0
+D0524,T03759,AP,Advance discrepancy,15-10-2019,1035,07-11-2019,Closed without credit,0
+D0525,T03760,AP,Missing or incorrect POD,23-10-2019,800,08-11-2019,Closed without credit,0
+D0526,T03761,AP,Advance discrepancy,17-10-2019,810,13-11-2019,Closed without credit,0
+D0527,T03768,AP,Advance discrepancy,16-10-2019,900,24-10-2019,Closed without credit,0
+D0528,T03769,AP,Missing or incorrect POD,21-10-2019,2100,21-11-2019,Closed without credit,0
+D0529,T03770,AR,Late delivery penalty,19-10-2019,990,18-11-2019,Credit agreed,990
+D0530,T03771,AP,Damage or shortage,19-10-2019,870,23-10-2019,Credit agreed,870
+D0531,T03780,AR,Short payment,23-11-2019,500,06-12-2019,Credit agreed,500
+D0532,T03800,AP,Missing or incorrect POD,18-10-2019,810,17-11-2019,Closed without credit,0
+D0533,T03812,AR,Short payment,18-11-2019,2200,27-11-2019,Closed without credit,0
+D0534,T03814,AR,Late delivery penalty,15-10-2019,800,22-10-2019,Credit agreed,800
+D0535,T03815,AP,Missing or incorrect POD,17-10-2019,1155,25-10-2019,Closed without credit,0
+D0536,T03820,AR,Late delivery penalty,15-10-2019,705,15-11-2019,Credit agreed,705
+D0537,T03831,AP,Damage or shortage,12-10-2019,1155,05-11-2019,Closed without credit,0
+D0538,T03841,AP,Missing or incorrect POD,13-10-2019,700,13-11-2019,Closed without credit,0
+D0539,T03856,AR,Late delivery penalty,08-10-2019,700,13-10-2019,Credit agreed,700
+D0540,T03859,AR,Late delivery penalty,08-10-2019,765,22-10-2019,Credit agreed,765
+D0541,T03866,AP,Damage or shortage,05-10-2019,765,14-10-2019,Credit agreed,765
+D0542,T03887,AP,Missing or incorrect POD,27-09-2019,750,12-10-2019,Closed without credit,0
+D0543,T03896,AP,Advance discrepancy,17-09-2019,750,27-09-2019,Closed without credit,0
+D0544,T03903,AR,Late delivery penalty,17-09-2019,705,05-10-2019,Credit agreed,705
+D0545,T03908,AR,Short payment,18-10-2019,930,30-10-2019,Closed without credit,0
+D0546,T03919,AP,Advance discrepancy,09-09-2019,705,03-10-2019,Closed without credit,0
+D0547,T03922,AP,Missing or incorrect POD,13-09-2019,705,18-09-2019,Closed without credit,0
+D0548,T03930,AR,Late delivery penalty,10-09-2019,705,16-09-2019,Closed without credit,0
+D0549,T03936,AP,Missing or incorrect POD,12-09-2019,705,21-09-2019,Closed without credit,0
+D0550,T03938,AP,Damage or shortage,10-09-2019,705,07-10-2019,Credit agreed,705
+D0551,T03944,AR,Late delivery penalty,05-09-2019,870,24-09-2019,Credit agreed,870
+D0552,T03949,AP,Advance discrepancy,21-08-2019,870,07-09-2019,Closed without credit,0
+D0553,T03951,AR,Late delivery penalty,27-08-2019,585,24-09-2019,Credit agreed,585
+D0554,T03955,AP,Advance discrepancy,19-08-2019,600,09-09-2019,Closed without credit,0
+D0555,T03958,AP,Damage or shortage,20-08-2019,810,29-08-2019,Closed without credit,0
+D0556,T03959,AP,Advance discrepancy,19-08-2019,810,18-09-2019,Closed without credit,0
+D0557,T03963,AP,Damage or shortage,14-08-2019,705,29-08-2019,Credit agreed,705
+D0558,T03966,AP,Advance discrepancy,06-08-2019,735,21-08-2019,Closed without credit,0
+D0559,T03972,AP,Missing or incorrect POD,15-08-2019,300,25-08-2019,Closed without credit,0
+D0560,T03974,AP,Missing or incorrect POD,15-08-2019,900,04-09-2019,Closed without credit,0
+D0561,T03976,AP,Damage or shortage,13-08-2019,800,27-08-2019,Closed without credit,0
+D0562,T03978,AP,Missing or incorrect POD,15-08-2019,1800,27-08-2019,Closed without credit,0
+D0563,T03991,AP,Damage or shortage,13-08-2019,1100,10-09-2019,Credit agreed,1100
+D0564,T03994,AP,Missing or incorrect POD,08-08-2019,500,27-08-2019,Closed without credit,0
+D0565,T03998,AR,Short payment,09-09-2019,800,29-09-2019,Closed without credit,0
+D0566,T04002,AP,Advance discrepancy,31-07-2019,500,15-08-2019,Closed without credit,0
+D0567,T04003,AR,Late delivery penalty,03-08-2019,1100,25-08-2019,Credit agreed,1100
+D0568,T04007,AR,Late delivery penalty,29-07-2019,810,22-08-2019,Closed without credit,0
+D0569,T04017,AP,Missing or incorrect POD,28-07-2019,1400,10-08-2019,Closed without credit,0
+D0570,T04021,AP,Damage or shortage,24-07-2019,705,13-08-2019,Closed without credit,0
+D0571,T04030,AR,Short payment,27-08-2019,1770,06-09-2019,Credit agreed,1770
+D0572,T04039,AP,Damage or shortage,22-07-2019,1300,30-07-2019,Closed without credit,0
+D0573,T04042,AR,Short payment,23-08-2019,1600,28-08-2019,Credit agreed,1600
+D0574,T04048,AR,Short payment,21-08-2019,600,02-09-2019,Credit agreed,600
+D0575,T04051,AR,Late delivery penalty,19-07-2019,735,05-08-2019,Credit agreed,735
+D0576,T04054,AR,Late delivery penalty,18-07-2019,700,08-08-2019,Credit agreed,700
+D0577,T04058,AP,Advance discrepancy,16-07-2019,735,24-07-2019,Closed without credit,0
+D0578,T04062,AP,Damage or shortage,17-07-2019,735,26-07-2019,Credit agreed,735
+D0579,T04068,AP,Missing or incorrect POD,18-07-2019,1500,08-08-2019,Closed without credit,0
+D0580,T04077,AP,Missing or incorrect POD,17-07-2019,810,26-07-2019,Closed without credit,0
+D0581,T04084,AP,Advance discrepancy,11-07-2019,1365,22-07-2019,Closed without credit,0
+D0582,T04090,AP,Damage or shortage,15-07-2019,735,25-07-2019,Closed without credit,0
+D0583,T04103,AR,Late delivery penalty,13-07-2019,705,14-08-2019,Credit agreed,705
+D0584,T04113,AP,Missing or incorrect POD,13-07-2019,705,20-07-2019,Closed without credit,0
+D0585,T04115,AP,Missing or incorrect POD,12-07-2019,840,02-08-2019,Closed without credit,0
+D0586,T04118,AR,Short payment,05-08-2019,400,17-08-2019,Credit agreed,400
+D0587,T04125,AP,Missing or incorrect POD,03-07-2019,900,29-07-2019,Closed without credit,0
+D0588,T04145,AR,Late delivery penalty,26-06-2019,885,13-07-2019,Credit agreed,885
+D0589,T04147,AR,Short payment,31-07-2019,500,25-08-2019,Closed without credit,0
+D0590,T04153,AR,Short payment,28-07-2019,840,18-08-2019,Closed without credit,0
+D0591,T04181,AP,Missing or incorrect POD,16-06-2019,870,09-07-2019,Closed without credit,0
+D0592,T04183,AR,Short payment,20-07-2019,200,24-07-2019,Credit agreed,200
+D0593,T04189,AR,Short payment,22-05-2019,700,09-06-2019,Credit agreed,700
+D0594,T04196,AR,Short payment,02-07-2019,750,31-07-2019,Closed without credit,0
+D0595,T04198,AP,Damage or shortage,29-04-2019,810,08-05-2019,Closed without credit,0
+D0596,T04201,AP,Missing or incorrect POD,24-04-2019,870,30-04-2019,Closed without credit,0
+D0597,T04202,AP,Damage or shortage,19-04-2019,870,14-05-2019,Credit agreed,870
+D0598,T04204,AP,Advance discrepancy,21-05-2019,585,10-06-2019,Closed without credit,0
+D0599,T04209,AP,Damage or shortage,16-04-2019,855,01-05-2019,Credit agreed,855
+D0600,T04223,AP,Damage or shortage,19-04-2019,600,29-04-2019,Credit agreed,600
+D0601,T04232,AP,Advance discrepancy,30-04-2019,750,09-05-2019,Closed without credit,0
+D0602,T04234,AR,Short payment,18-06-2019,200,16-07-2019,Closed without credit,0
+D0603,T04240,AR,Short payment,22-06-2019,400,26-06-2019,Credit agreed,400
+D0604,T04244,AP,Damage or shortage,14-04-2019,200,03-05-2019,Credit agreed,200
+D0605,T04249,AP,Damage or shortage,19-04-2019,750,09-05-2019,Credit agreed,750
+D0606,T04255,AP,Advance discrepancy,17-04-2019,975,29-04-2019,Closed without credit,0
+D0607,T04256,AR,Short payment,24-05-2019,1140,30-05-2019,Credit agreed,1140
+D0608,T04257,AP,Damage or shortage,20-04-2019,870,28-04-2019,Credit agreed,870
+D0609,T04268,AP,Advance discrepancy,24-04-2019,735,29-04-2019,Closed without credit,0
+D0610,T04270,AP,Advance discrepancy,23-04-2019,870,18-05-2019,Closed without credit,0
+D0611,T04272,AP,Advance discrepancy,24-04-2019,750,03-05-2019,Closed without credit,0
+D0612,T04273,AP,Missing or incorrect POD,27-04-2019,200,28-05-2019,Closed without credit,0
+D0613,T04275,AR,Short payment,28-05-2019,800,22-06-2019,Closed without credit,0
+D0614,T04286,AP,Missing or incorrect POD,27-04-2019,870,22-05-2019,Closed without credit,0
+D0615,T04307,AP,Damage or shortage,05-05-2019,800,04-06-2019,Closed without credit,0
+D0616,T04315,AP,Missing or incorrect POD,08-05-2019,500,25-05-2019,Closed without credit,0
+D0617,T04330,AP,Advance discrepancy,12-05-2019,885,11-06-2019,Closed without credit,0
+D0618,T04331,AR,Short payment,14-06-2019,810,15-07-2019,Closed without credit,0
+D0619,T04335,AP,Advance discrepancy,13-05-2019,1110,07-06-2019,Closed without credit,0
+D0620,T04349,AP,Advance discrepancy,15-05-2019,800,26-05-2019,Closed without credit,0
+D0621,T04353,AP,Missing or incorrect POD,18-05-2019,810,10-06-2019,Closed without credit,0
+D0622,T04357,AR,Short payment,21-06-2019,300,30-06-2019,Closed without credit,0
+D0623,T04365,AP,Missing or incorrect POD,30-03-2019,750,30-04-2019,Closed without credit,0
+D0624,T04366,AP,Missing or incorrect POD,30-03-2019,870,12-04-2019,Closed without credit,0
+D0625,T04384,AP,Advance discrepancy,27-04-2019,1000,22-05-2019,Closed without credit,0
+D0626,T04388,AP,Missing or incorrect POD,29-04-2019,735,14-05-2019,Closed without credit,0
+D0627,T04389,AP,Damage or shortage,30-04-2019,700,10-05-2019,Closed without credit,0
+D0628,T04391,AP,Advance discrepancy,30-04-2019,810,29-05-2019,Closed without credit,0
+D0629,T04396,AP,Damage or shortage,17-04-2019,735,25-04-2019,Credit agreed,735
+D0630,T04399,AP,Damage or shortage,26-04-2019,750,18-05-2019,Credit agreed,750
+D0631,T04401,AP,Advance discrepancy,25-04-2019,400,19-05-2019,Closed without credit,0
+D0632,T04409,AR,Short payment,31-05-2019,810,05-06-2019,Credit agreed,810
+D0633,T04417,AR,Short payment,20-06-2019,500,09-07-2019,Credit agreed,500
+D0634,T04423,AP,Advance discrepancy,18-05-2019,735,02-06-2019,Closed without credit,0
+D0635,T04430,AR,Short payment,01-06-2019,870,15-06-2019,Credit agreed,870
+D0636,T04432,AP,Damage or shortage,29-04-2019,500,29-05-2019,Closed without credit,0
+D0637,T04434,AP,Advance discrepancy,04-06-2019,1020,01-07-2019,Closed without credit,0
+D0638,T04440,AP,Advance discrepancy,08-06-2019,585,04-07-2019,Closed without credit,0
+D0639,T04443,AP,Missing or incorrect POD,11-06-2019,200,23-06-2019,Closed without credit,0
+D0640,T04450,AR,Short payment,12-07-2019,735,20-07-2019,Closed without credit,0
+D0641,T04452,AP,Damage or shortage,11-06-2019,1020,11-07-2019,Closed without credit,0
+D0642,T04454,AR,Short payment,17-07-2019,1020,02-08-2019,Credit agreed,1020
+D0643,T04460,AR,Short payment,19-07-2019,300,10-08-2019,Credit agreed,300
+D0644,T04461,AR,Short payment,19-07-2019,700,26-07-2019,Credit agreed,700
+D0645,T04462,AP,Damage or shortage,15-06-2019,1900,25-06-2019,Closed without credit,0
+D0646,T04463,AP,Damage or shortage,14-06-2019,810,30-06-2019,Credit agreed,810
+D0647,T04466,AR,Short payment,18-07-2019,840,23-07-2019,Closed without credit,0
+D0648,T04467,AP,Damage or shortage,15-06-2019,900,11-07-2019,Credit agreed,900
+D0649,T04474,AR,Short payment,01-07-2019,1020,08-07-2019,Closed without credit,0
+D0650,T04483,AP,Advance discrepancy,29-05-2019,885,20-06-2019,Closed without credit,0
+D0651,T04490,AP,Advance discrepancy,29-05-2019,735,25-06-2019,Closed without credit,0
+D0652,T04493,AP,Missing or incorrect POD,02-06-2019,705,26-06-2019,Closed without credit,0
+D0653,T04498,AP,Missing or incorrect POD,02-06-2019,585,17-06-2019,Closed without credit,0
+D0654,T04499,AP,Missing or incorrect POD,03-06-2019,735,24-06-2019,Closed without credit,0
+D0655,T04514,AP,Missing or incorrect POD,04-06-2019,705,16-06-2019,Closed without credit,0
+D0656,T04525,AP,Missing or incorrect POD,19-05-2019,1125,12-06-2019,Closed without credit,0
+D0657,T04530,AR,Short payment,03-07-2019,585,21-07-2019,Closed without credit,0
+D0658,T04531,AP,Damage or shortage,02-06-2019,2000,27-06-2019,Closed without credit,0
+D0659,T04533,AP,Advance discrepancy,18-05-2019,2200,18-06-2019,Closed without credit,0
+D0660,T04536,AP,Damage or shortage,18-05-2019,700,17-06-2019,Credit agreed,700
+D0661,T04544,AP,Damage or shortage,03-06-2019,700,16-06-2019,Closed without credit,0
+D0662,T04584,AP,Damage or shortage,24-05-2019,1400,07-06-2019,Credit agreed,1400
+D0663,T04592,AP,Advance discrepancy,25-05-2019,870,23-06-2019,Closed without credit,0
+D0664,T04594,AP,Missing or incorrect POD,27-05-2019,840,18-06-2019,Closed without credit,0
+D0665,T04604,AP,Advance discrepancy,25-05-2019,735,23-06-2019,Closed without credit,0
+D0666,T04620,AP,Advance discrepancy,29-03-2019,600,17-04-2019,Closed without credit,0
+D0667,T04624,AR,Short payment,06-05-2019,400,21-05-2019,Credit agreed,400
+D0668,T04625,AR,Short payment,30-04-2019,750,30-05-2019,Closed without credit,0
+D0669,T04627,AP,Damage or shortage,19-04-2019,600,29-04-2019,Closed without credit,0
+D0670,T04628,AR,Short payment,26-05-2019,870,08-06-2019,Credit agreed,870
+D0671,T04644,AR,Short payment,30-04-2019,675,25-05-2019,Closed without credit,0
